@@ -1,0 +1,6 @@
+# Climate dashboard for Senegal and its neighboring countries.
+# Install with: python -m pip install -r requirements.txt
+# Monthly climate values are illustrative averages, not live observations.
+customtkinter>=5.2
+matplotlib>=3.7
+tkintermapview>=1.29
