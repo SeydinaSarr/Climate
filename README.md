@@ -7,6 +7,7 @@ A desktop climate dashboard for Senegal and its neighboring countries: Mauritani
 ### Features
 
 - Select a capital from the sidebar or map.
+- Switch the interface between English and French.
 - View annual summaries and monthly temperature, rainfall, and sunshine charts.
 - Compare two cities and switch temperature units between °C and °F.
 - Search for a place on the map and save the chart as a PNG.
@@ -43,6 +44,7 @@ Une application de bureau pour consulter le climat du Sénégal et des pays vois
 ### Fonctionnalités
 
 - Sélectionner une capitale dans la barre latérale ou sur la carte.
+- Basculer l'interface entre le français et l'anglais.
 - Consulter les résumés annuels et les graphiques mensuels de température, de précipitations et d'ensoleillement.
 - Comparer deux villes et choisir l'unité de température : °C ou °F.
 - Rechercher un lieu sur la carte et enregistrer le graphique au format PNG.
